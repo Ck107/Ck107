@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SkyDive AI</string>
+    <string name="welcome_message">Your space for thoughtful conversations and ideas.</string>
+    <string name="ai_service_status">The app is ready. Connect an AI service to enable responses.</string>
+    <string name="prompt_hint">Write a message…</string>
+    <string name="send_prompt">Send</string>
+    <string name="prompt_required">Enter a message first</string>
+    <string name="ai_service_unavailable">An AI service has not been configured yet.</string>
+</resources>
